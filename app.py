@@ -9,7 +9,7 @@ from pathlib import Path
 # --------------------------------------------------
 
 st.set_page_config(
-    page_title="AndesRetail | Valoración de vehículos",
+    page_title="Estimación del precio de venta de vehículos usados",
     page_icon="🚗",
     layout="wide",
     initial_sidebar_state="collapsed"
@@ -422,8 +422,10 @@ if submitted:
 
 st.markdown("""
 <div class="footer">
-    AndesRetail · Proyecto académico de análisis de datos e inteligencia artificial
+    Trabajo final · Proyecto académico de Análisis de datos con inteligencia artificial
     <br>
     Modelo predictivo: Random Forest Regressor
+    <br>
+    Valeria Zuluaga Alzate
 </div>
 """, unsafe_allow_html=True)
