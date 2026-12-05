@@ -148,7 +148,7 @@ def cargar_modelo():
 
 st.markdown("""
 <div class="hero">
-    <h1>🚗 AndesRetail | Valoración de vehículos</h1>
+    <h1>🚗 Estimación del precio de venta de vehículos usados</h1>
     <p>
         Estima el precio de un vehículo usado mediante un modelo
         de Machine Learning entrenado con datos históricos.
@@ -375,7 +375,7 @@ if submitted:
 
         st.markdown("""
             <div style="color:#64748B; font-size:0.85rem;">
-                Estimación generada por el modelo Random Forest de AndesRetail.
+                Estimación generada por el modelo Random Forest.
             </div>
         </div>
         """, unsafe_allow_html=True)
